@@ -1,5 +1,9 @@
 # Vee
 
+> [!IMPORTANT]
+> **Vee has been archived in favor of [Stackbar](https://github.com/navbytes/stackbar)** — a native macOS 26 launcher, menu-bar, and widget host where plugins are sandboxed Swift apps ([stackbar.app](https://stackbar.app) · `brew install --cask navbytes/tap/stackbar`).
+> Looking for curated plugins? See **[navbytes/stackbar-plugins](https://github.com/navbytes/stackbar-plugins)**.
+
 [![Release](https://img.shields.io/github/v/release/navbytes/vee?sort=semver)](https://github.com/navbytes/vee/releases) [![Platform](https://img.shields.io/badge/macOS-26%2B%20(Apple%20Silicon)-black?logo=apple)](https://vee.navbytes.io/guide/getting-started/) [![Swift](https://img.shields.io/badge/Swift-6.2-orange?logo=swift)](https://swift.org) [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **A native, leak-free macOS menu-bar script runner.**
